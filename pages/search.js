@@ -59,7 +59,7 @@ export default function AdvancedSearch() {
                         <Form.Label>Geo Location</Form.Label>
                         <Form.Control type="text" {...register("geoLocation")} />
                         <Form.Text className="text-muted">
-                            Case-sensitive (e.g., "Europe", "France", "Paris", "China", "New York"), use | for multiple values.
+                            Case-sensitive (e.g., Europe, France, Paris, China, New York), use | for multiple values.
                         </Form.Text>
                     </Form.Group>
                 </Col>
@@ -68,7 +68,7 @@ export default function AdvancedSearch() {
                         <Form.Label>Medium</Form.Label>
                         <Form.Control type="text" {...register("medium")} />
                         <Form.Text className="text-muted">
-                            Case-sensitive (e.g., "Ceramics", "Furniture", "Paintings", "Sculpture"), use | for multiple values.
+                            Case-sensitive (e.g., Ceramics, Furniture, Paintings, Sculpture), use | for multiple values.
                         </Form.Text>
                     </Form.Group>
                 </Col>
